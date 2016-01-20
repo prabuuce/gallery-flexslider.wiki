@@ -1,15 +1,14 @@
 Welcome to the gallery-flexslider wiki!
 
 gallery-flexslider v 1.0 
+
 * Install the plugin by uploading gallery-flexslider.zip
 * Create a new gallery-flexslider post (from your dashboard).
 * In the post add a gallery (create a new) of images
 * Save the post
+* Insert Shortcode into any post or page.
 
-
-Insert Shortcode into any post or page.
-
-h4. Usage
+### Usage
 
 Insert a slider of a gallery of images in a gallery-flexslider post with Title - "Hello World".
 
@@ -23,7 +22,7 @@ Insert a slider corresponding to a gallery of images from every gallery-flexslid
 
 [gallery-flexslider numberofpost=-1]
 
-Options
+### Options
 The following basic options are supported:
 
 posttitle
