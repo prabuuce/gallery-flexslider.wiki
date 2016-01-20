@@ -31,4 +31,4 @@ numberofpost
 (int) (optional) The number of sliders to insert.
 > 0 - Displays one slider for each <numberofpost> gallery-flexslider post, selected in the descending order of creation.
 
--1 - Displays one slider for every gallery-flexslider post, selected in the descending order of creation.
+> -1 - Displays one slider for every gallery-flexslider post, selected in the descending order of creation.
